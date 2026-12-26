@@ -1,6 +1,15 @@
-# Slowly
-Simple Android project which relieves undergraduates' stress
+# Slowly · Android
 
-不能使用登录注册功能,但可以游客登陆(只缺少数据记录功能),因为服务器由另一个同学维护.
+**English** · [简体中文](README_zh.md)
 
-[Download](https://github.com/zhaoyiming/Slowly/releases)
+A student-built Android app for breathing exercises, focus sessions and sleep routines.
+
+[Download the v1.0 APK](https://github.com/zhaoyiming/Slowly/releases/download/1.0/slowly-release.apk)　·　[Release page](https://github.com/zhaoyiming/Slowly/releases)　·　[App module](app/)
+
+## Try guest mode
+
+Choose **Guest** on the sign-in screen to explore the exercises. The separate account service is unavailable, so registration, account sign-in and activity recording are unavailable.
+
+## Android project
+
+Open the project root in Android Studio. The [module configuration](app/build.gradle) targets API 28 and requires API 26 or later. Start with the [main activity](app/src/main/java/com/ming/slowly/MainActivity.java), [layouts](app/src/main/res/layout/) and [image resources](app/src/main/res/drawable-xxhdpi/).
